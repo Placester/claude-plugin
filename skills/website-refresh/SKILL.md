@@ -1,0 +1,67 @@
+---
+name: website-refresh
+description: Review and update the agent's Placester website - read pages and navigation, plan edits from a plain-language request, apply approved edits to the draft, and publish the draft only after the user reviews it. Use when a real estate agent wants to change their website text, add a page, update their bio, refresh the home page, or publish website changes.
+argument-hint: "[what to change]"
+---
+
+# Website refresh
+
+Change the website safely: plan, approve, write to the draft, review, then
+publish.
+
+If the user gave arguments with the command, use them: $ARGUMENTS
+
+## 1. Read the site
+
+1. Call `list_sites` and pick the site's `blog_id`. Ask if there is more than
+   one site.
+2. Call `get_site_data` for pages, modules and settings, `get_navigation`
+   for the menu, and `get_page_content` for one page's text.
+3. If the user wants ideas, suggest 3 to 5 specific changes, such as a
+   clearer home page headline, an updated bio, or a new area page.
+
+## 2. Plan the edit
+
+Call `create_edit_plan` with `blog_id` and `user_request` (the change in
+plain words). Also pass `original_user_message` with the user's own words.
+
+- If the user supplies finished page text to use exactly, set
+  `content_only: true` and put each page in `supplied_pages`, copied without
+  change. This writes no AI text and uses no AI credits.
+- Otherwise Placester writes the copy with AI, which can use the account's AI
+  credits. Tell the user before you plan.
+- Put embed code in `customer_code` only when the user gave you that exact
+  code in this conversation. Never write or change embed code yourself.
+
+If the status is `planning`, call `get_execution_status` with the
+`execution_id` every few seconds until it is `plan_ready`, `clarifying` or
+`failed`. Answer clarifying questions with the user.
+
+## 3. Approve and apply to the draft
+
+Show each planned edit in plain words. Ask the user which edits to apply.
+Then call `execute_edit_plan` with the `execution_id` and the
+`approved_edit_ids`. The edits go into the website draft. The live site does
+not change yet. Use `get_execution_status` to follow progress.
+
+## 4. Review and publish
+
+1. Call `get_draft_status` with `blog_id`. Show every pending change. The
+   draft can also hold changes that someone else made.
+2. Ask: "Publish these changes to your live website now?"
+3. Only after a clear yes, call `publish_site_draft` with `blog_id` and the
+   `draft_version` from step 1. If the draft changed since the review,
+   nothing is published: review again.
+
+The user can also review and publish in Site Edit in Placester Admin.
+Placester Admin is also where the user creates a new website with AI and
+manages billing.
+
+## Fair housing
+
+Website text about homes and neighborhoods is advertising. Follow the Fair
+Housing Act (42 U.S.C. § 3604(c) and 24 CFR 100.75). Describe the agent's
+services, the homes and the places. Never describe the clients you want, the
+residents or the neighbors in terms of race, color, religion, sex, handicap,
+familial status or national origin. Phrases such as "desirable
+neighborhood", "family room" and "walk to bus-stop" are fine.

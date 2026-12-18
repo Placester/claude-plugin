@@ -1,0 +1,15 @@
+{
+  "name": "placester",
+  "description": "Placester plugins for Claude",
+  "owner": {
+    "name": "Placester, Inc.",
+    "email": "support@placester.com"
+  },
+  "plugins": [
+    {
+      "name": "placester",
+      "source": "./",
+      "description": "Real estate workflows on your Placester account: listings, market snapshots, lead follow-up, email, blog, website and brokerage."
+    }
+  ]
+}
