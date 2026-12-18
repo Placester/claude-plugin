@@ -9,7 +9,26 @@
     {
       "name": "placester",
       "source": "./",
-      "description": "Real estate workflows on your Placester account: listings, market snapshots, lead follow-up, email, blog, website and brokerage."
+      "description": "Real estate workflows on your Placester account: listings, market snapshots, lead follow-up, email, blog, website and brokerage.",
+      "version": "1.1.1",
+      "author": {
+        "name": "Placester, Inc.",
+        "email": "support@placester.com",
+        "url": "https://placester.com"
+      },
+      "homepage": "https://support.placester.com/article/verc9msssn-connect-placester-to-an-ai-assistant",
+      "repository": "https://github.com/Placester/claude-plugin",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "real-estate",
+        "mls",
+        "idx",
+        "crm",
+        "listings",
+        "realtor",
+        "brokerage"
+      ]
     }
   ]
 }

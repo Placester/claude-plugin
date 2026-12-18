@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 — 2026-12-18
+
+- The marketplace entry names Placester, Inc. as the author, with the
+  homepage, repository, license and keywords, so the Claude app does not
+  show "Unknown developer".
+
 ## 1.1.0 — 2026-12-18
 
 - `market-snapshot`, `listing-presentation` and `open-house-tour` use the new
