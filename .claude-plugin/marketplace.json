@@ -10,7 +10,7 @@
       "name": "placester",
       "source": "./",
       "description": "Real estate workflows on your Placester account: listings, market snapshots, lead follow-up, email, blog, website and brokerage.",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "author": {
         "name": "Placester, Inc.",
         "email": "support@placester.com",

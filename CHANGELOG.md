@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.5 — 2026-12-18
+
+- `plugin.json` no longer sets `privacyPolicyUrl`. The directory portal
+  reports that field as an unknown key, and it reads the same privacy link
+  from the README.
+
 ## 1.1.4 — 2026-12-18
 
 - `plugin.json` sets `privacyPolicyUrl`, so the directory does not read it
