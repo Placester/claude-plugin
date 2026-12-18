@@ -9,8 +9,6 @@ argument-hint: "[topic]"
 Help the agent put a useful post on their website. Every post starts as an
 unpublished draft.
 
-If the user gave arguments with the command, use them: $ARGUMENTS
-
 ## 1. Find the website
 
 Call `list_sites` and use the site's `blog_id`. If there is more than one

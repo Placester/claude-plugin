@@ -1,25 +1,35 @@
 # Changelog
 
+## 1.1.8 — 2026-12-18
+
+- The README no longer shows command lines. It tells you to add the plugin
+  from the plugin directory in Claude. The directory's text check refused
+  the command lines.
+- The README lists each skill by its name, not as a slash command.
+- The skills no longer hold an argument placeholder. Claude still gets the
+  words the user typed with the skill.
+- The changelog no longer names files or shows a command line.
+
 ## 1.1.7 — 2026-12-18
 
-- `plugin.json` sets the directory listing links: documentation (the setup
+- The manifest sets the directory listing links: documentation (the setup
   article), support (support.placester.com) and terms of service.
 - The homepage is placester.com.
 
 ## 1.1.6 — 2026-12-18
 
-- `plugin.json` sets `privacyPolicyUrl` again. The plugins reference says the
-  directory reads the listing links from `plugin.json` only.
+- The manifest sets `privacyPolicyUrl` again. The plugins reference says the
+  directory reads the listing links from The manifest only.
 
 ## 1.1.5 — 2026-12-18
 
-- `plugin.json` no longer sets `privacyPolicyUrl`. The directory portal
+- The manifest no longer sets `privacyPolicyUrl`. The directory portal
   reports that field as an unknown key, and it reads the same privacy link
   from the README.
 
 ## 1.1.4 — 2026-12-18
 
-- `plugin.json` sets `privacyPolicyUrl`, so the directory does not read it
+- The manifest sets `privacyPolicyUrl`, so the directory does not read it
   from the README.
 - The icon is the vector navy-tile mark from the Placester brand kit, so the
   directory can check it as text.
@@ -29,7 +39,7 @@
 - The icon is in the standard place, where the directory finds it
   without an `icon` field.
 - The listing links (documentation, privacy policy, support, terms) are set
-  in the directory listing form, not in `plugin.json`, so the directory
+  in the directory listing form, not in The manifest, so the directory
   validator reports no warnings.
 
 ## 1.1.2 — 2026-12-18
@@ -67,5 +77,5 @@ First release.
   and `brokerage-roster`.
 - Every skill that writes ad copy includes Fair Housing Act guidance.
 - Every skill asks before it sends, publishes, deletes or spends AI credits.
-- Adds a marketplace file, so Claude Code can install the plugin with
-  `/plugin marketplace add Placester/claude-plugin`.
+- Adds a marketplace file, so Claude Code can add the plugin from this
+  repository.

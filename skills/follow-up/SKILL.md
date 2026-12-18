@@ -9,8 +9,6 @@ argument-hint: "[person name, email or phone]"
 Help the agent take the next useful step with one person, or pick the people
 who need attention first.
 
-If the user gave arguments with the command, use them: $ARGUMENTS
-
 ## 1. Find the person
 
 - For a named person, call `search_people` with `query` (a name, email or

@@ -9,8 +9,6 @@ argument-hint: "[what to change]"
 Change the website safely: plan, approve, write to the draft, review, then
 publish.
 
-If the user gave arguments with the command, use them: $ARGUMENTS
-
 ## 1. Read the site
 
 1. Call `list_sites` and pick the site's `blog_id`. Ask if there is more than

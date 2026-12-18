@@ -10,8 +10,6 @@ Summarize recent sales in an area from the Placester connector, with honest
 limits. This is a summary of MLS data, not an appraisal and not a CMA for a
 specific home. Use the `listing-presentation` skill for one specific home.
 
-If the user gave arguments with the command, use them: $ARGUMENTS
-
 ## 1. Define the area and the period
 
 Confirm these values. Use sensible defaults and say what you used:

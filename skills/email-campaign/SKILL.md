@@ -9,8 +9,6 @@ argument-hint: "[topic or audience]"
 Write good real estate email, save it in Placester, and send it only when the
 user clearly says to send.
 
-If the user gave arguments with the command, use them: $ARGUMENTS
-
 ## Safety rules
 
 - `send_email_blast` sends real email to real people. It cannot be undone.

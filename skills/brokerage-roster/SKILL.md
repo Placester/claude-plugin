@@ -10,8 +10,6 @@ Help a broker or a brokerage Admin keep the roster correct. Write actions
 need the brokerage owner or an Admin of it. Anyone else gets an access
 error; explain that plainly.
 
-If the user gave arguments with the command, use them: $ARGUMENTS
-
 ## 1. Pick the account
 
 Call `whoami` to see which account the session acts as. If the user manages

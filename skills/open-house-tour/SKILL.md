@@ -20,8 +20,6 @@ Ask only for what is missing and needed:
 - the day or date range of the tour;
 - "must haves", such as a garage or a first-floor bedroom.
 
-If the user gave arguments with the command, use them: $ARGUMENTS
-
 ## 2. Search
 
 1. Call `search_open_houses` with the area and filters.

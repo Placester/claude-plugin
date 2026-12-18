@@ -18,53 +18,36 @@ The plugin has two parts:
 - A Placester account on the Agent Plus plan or higher.
 - Claude Code, Claude Desktop, Cowork or claude.ai.
 
-## Install
+## Add the plugin
 
-### Claude Code
-
-```bash
-claude plugin marketplace add Placester/claude-plugin
-claude plugin install placester@placester
-```
-
-Or, inside a session:
-
-```text
-/plugin marketplace add Placester/claude-plugin
-/plugin install placester@placester
-```
-
-### claude.ai, Claude Desktop and Cowork
-
-Add the Placester plugin from the directory. Then open the plugin and connect
-the **Placester** connector under **Connectors**.
+Add the Placester plugin from the plugin directory in Claude. Then open the
+plugin and connect the **Placester** connector under **Connectors**.
 
 ## Connect and sign in
 
 The first time Claude uses a Placester tool, it asks you to sign in. Use your
-normal Placester login, then click **Allow**. In Claude Code, you can also run
-`/mcp`, select `plugin:placester:placester`, and choose **Authenticate**.
+normal Placester login, then click **Allow**.
 
-The connector uses OAuth 2.1 with PKCE. The plugin stores no password, token
-or key. To disconnect, remove the connector in your Claude settings.
+The connector uses OAuth 2.1 with PKCE. The plugin stores no password and no
+other secret. To disconnect, remove the connector in Claude.
 
 Help article:
 <https://support.placester.com/article/verc9msssn-connect-placester-to-an-ai-assistant>
 
 ## Skills
 
-Each skill loads when your request matches it. You can also run it by name.
+Each skill loads when your request matches it. You can also ask for it by name.
 
-| Command | What it does |
+| Skill | What it does |
 |---|---|
-| `/placester:open-house-tour` | Finds open houses and active listings for a buyer and plans a tour. |
-| `/placester:market-snapshot` | Summarizes recent sales and inventory in an area, with honest limits. |
-| `/placester:follow-up` | Reviews a lead's history and suggests the next step; adds notes and tasks. |
-| `/placester:listing-presentation` | Prepares a seller appointment: subject home, comps, competition, description. |
-| `/placester:email-campaign` | Drafts listing emails, templates and drip campaigns; sends only on your say-so. |
-| `/placester:blog-post` | Writes a blog post as a draft; publishes or schedules only on your say-so. |
-| `/placester:website-refresh` | Plans website edits, applies them to the draft, and publishes after review. |
-| `/placester:brokerage-roster` | Manages agents, offices, groups and invitations for a brokerage. |
+| `open-house-tour` | Finds open houses and active listings for a buyer and plans a tour. |
+| `market-snapshot` | Summarizes recent sales and inventory in an area, with honest limits. |
+| `follow-up` | Reviews a lead's history and suggests the next step; adds notes and tasks. |
+| `listing-presentation` | Prepares a seller appointment: subject home, comps, competition, description. |
+| `email-campaign` | Drafts listing emails, templates and drip campaigns; sends only on your say-so. |
+| `blog-post` | Writes a blog post as a draft; publishes or schedules only on your say-so. |
+| `website-refresh` | Plans website edits, applies them to the draft, and publishes after review. |
+| `brokerage-roster` | Manages agents, offices, groups and invitations for a brokerage. |
 
 ## Safety
 
@@ -80,7 +63,7 @@ Each skill loads when your request matches it. You can also run it by name.
 
 ## Data
 
-The plugin itself runs no code and stores no data. Your requests go to the
+The plugin itself has no program and stores no data. Your requests go to the
 Placester connector at `mcp.placester.com` under your own Placester login.
 The connector reads and changes data only in the Placester accounts you can
 access: listings from your approved MLS feeds, CRM people, websites, blog

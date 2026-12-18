@@ -9,8 +9,6 @@ argument-hint: "[address]"
 Prepare a one-page brief for one home. It supports the agent's judgment. It
 is not an appraisal.
 
-If the user gave arguments with the command, use them: $ARGUMENTS
-
 ## 1. The subject property
 
 1. Call `get_listing_details` with the `address`. If it is an active or
