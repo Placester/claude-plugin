@@ -22,7 +22,7 @@
     "website",
     "email-marketing"
   ],
-  "icon": "./assets/placester-logo-512.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://support.placester.com/article/verc9msssn-connect-placester-to-an-ai-assistant",
   "supportUrl": "https://support.placester.com",
   "privacyPolicyUrl": "https://placester.com/terms#chapter-4",
