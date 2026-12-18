@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.10 — 2026-12-18
+
+- The icon is a 512 by 512 PNG at the top of the plugin. The directory
+  did not show the SVG icon.
+
 ## 1.1.9 — 2026-12-18
 
 - The manifest names the Placester icon, so the directory listing shows
