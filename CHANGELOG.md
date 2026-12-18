@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.6 — 2026-12-18
+
+- `plugin.json` sets `privacyPolicyUrl` again. The plugins reference says the
+  directory reads the listing links from `plugin.json` only.
+
 ## 1.1.5 — 2026-12-18
 
 - `plugin.json` no longer sets `privacyPolicyUrl`. The directory portal
