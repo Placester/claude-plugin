@@ -17,7 +17,9 @@ If the user gave arguments with the command, use them: $ARGUMENTS
   phone). If more than one person matches, list them and ask which one.
 - For "who should I follow up with", call `search_people` with
   `entity_type: "lead"`, sorted by newest (`sort_by`, `sort_dir: "desc"`),
-  and filter by `status` when the user names one.
+  and filter by `status` when the user names one. Each person has
+  `last_active`: put people who were active recently, or never contacted,
+  first. Read notes and tasks only for the people you put on the list.
 
 ## 2. Read the history
 
@@ -42,8 +44,8 @@ Give a short brief:
 - one recommended next step, with a reason.
 
 When their activity shows clear interest, you can call
-`search_active_listings` with matching criteria and suggest 2 or 3 homes to
-send.
+`search_active_listings` with matching criteria and `available_only: 1`, and
+suggest 2 or 3 homes to send. A home under contract is not a good suggestion.
 
 ## 4. Act, with confirmation
 

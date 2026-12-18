@@ -30,7 +30,8 @@ Agree on these points before you write:
   personal check-in;
 - the audience: find recipients with `search_people` (by `tags`, `status`,
   `lead_source` or a name). You need their contact IDs.
-- the content source: listings from `search_active_listings` or
+- the content source: listings from `search_active_listings` (use
+  `available_only: 1` and `sort_field: "list_date"` for "new listings") or
   `search_open_houses`, market numbers from the `market-snapshot` skill, or
   the user's own text.
 

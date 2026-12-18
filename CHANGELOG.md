@@ -8,6 +8,9 @@
   covers when an area has no results.
 - `open-house-tour` uses the local open house time from the search.
 - `website-refresh` reads one page as short text with `get_site_data`.
+- `follow-up` ranks people by `last_active` and suggests only homes that are
+  still available (`available_only`).
+- `email-campaign` finds new listings with `sort_field: "list_date"`.
 - `blog-post` picks images from the photo grids of `list_media` and
   `search_stock_photos`.
 
