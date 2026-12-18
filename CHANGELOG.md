@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.4 — 2026-12-18
+
+- `plugin.json` sets `privacyPolicyUrl`, so the directory does not read it
+  from the README.
+- The icon is the vector navy-tile mark from the Placester brand kit, so the
+  directory can check it as text.
+
 ## 1.1.3 — 2026-12-18
 
 - The icon is in the standard place, where the directory finds it
