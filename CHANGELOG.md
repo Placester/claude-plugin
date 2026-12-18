@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.9 — 2026-12-18
+
+- The manifest names the Placester icon, so the directory listing shows
+  it. The icon was in the plugin, but no field pointed to it.
+
 ## 1.1.8 — 2026-12-18
 
 - The README no longer shows command lines. It tells you to add the plugin
