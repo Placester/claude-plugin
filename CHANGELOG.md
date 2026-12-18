@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.7 — 2026-12-18
+
+- `plugin.json` sets the directory listing links: documentation (the setup
+  article), support (support.placester.com) and terms of service.
+- The homepage is placester.com.
+
 ## 1.1.6 — 2026-12-18
 
 - `plugin.json` sets `privacyPolicyUrl` again. The plugins reference says the

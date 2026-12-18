@@ -1,17 +1,20 @@
 {
   "name": "placester",
   "displayName": "Placester",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "description": "Real estate workflows on your Placester account: search MLS listings and open houses, build market snapshots from sold homes, follow up on leads, draft email campaigns and blog posts, refresh your website draft, and manage your brokerage roster.",
   "author": {
     "name": "Placester, Inc.",
     "email": "support@placester.com",
     "url": "https://placester.com"
   },
-  "homepage": "https://support.placester.com/article/verc9msssn-connect-placester-to-an-ai-assistant",
+  "homepage": "https://placester.com",
   "repository": "https://github.com/Placester/claude-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://placester.com/terms#chapter-4",
+  "termsOfServiceUrl": "https://placester.com/terms",
+  "supportUrl": "https://support.placester.com",
+  "documentationUrl": "https://support.placester.com/article/verc9msssn-connect-placester-to-an-ai-assistant",
   "keywords": [
     "real-estate",
     "mls",
