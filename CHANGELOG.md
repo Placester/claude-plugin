@@ -2,7 +2,7 @@
 
 ## 1.1.3 — 2026-12-18
 
-- The icon is at `.claude-plugin/icon.png`, where the directory finds it
+- The icon is in the standard place, where the directory finds it
   without an `icon` field.
 - The listing links (documentation, privacy policy, support, terms) are set
   in the directory listing form, not in `plugin.json`, so the directory

@@ -1,7 +1,5 @@
 # Placester plugin for Claude
 
-![Placester](.claude-plugin/icon.png)
-
 Placester is a website, IDX and CRM platform for real estate agents and
 brokerages. This plugin connects Claude to your Placester account and adds
 skills for everyday real estate work: tour planning, market snapshots, lead
