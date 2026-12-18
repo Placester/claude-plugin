@@ -21,6 +21,10 @@ MLS disclosure into a page by hand.
    count and at a few results. This search uses every feed on the account. The
    site uses only its selected feeds, so the numbers can differ.
 
+Ignore results whose ID starts with `DEMOAI`. They are Placester sample homes,
+and a Mosaic site never shows them. If you find only those, the account needs
+a real MLS feed before the grid can show homes.
+
 If nothing matches, tell the agent and suggest a wider price or a nearby area.
 Do not publish an empty grid.
 
