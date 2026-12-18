@@ -23,7 +23,8 @@ If the user gave arguments with the command, use them: $ARGUMENTS
 1. Call `search_sold_listings` near the home:
    - `postal_code` or `city` and `state`;
    - beds within one of the subject, and square feet within about 20%;
-   - `close_date_start: "NOW-180DAYS"`, `close_date_end: "NOW"`.
+   - `close_date_start: "NOW-180DAYS"`, `close_date_end: "NOW"`;
+   - `home_type` that matches the subject, such as `single_family` or `condo`.
 2. If there are fewer than 3 results, widen one filter at a time and say
    which filter you widened.
 3. Pick the 3 to 6 closest matches. For each one, show the address, close
@@ -31,7 +32,8 @@ If the user gave arguments with the command, use them: $ARGUMENTS
 
 ## 3. Active competition
 
-Call `search_active_listings` with the same area and similar size. Show the
+Call `search_active_listings` with the same area, similar size, the same
+`home_type` and `purchase_types: "buy"`. Show the
 homes a buyer would compare against: asking price, size and days on market
 when present.
 

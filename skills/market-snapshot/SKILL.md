@@ -27,9 +27,18 @@ Confirm these values. Use sensible defaults and say what you used:
    - `city` and `state`, or `postal_code`, or `county`;
    - `close_date_start` (for example `NOW-90DAYS`) and `close_date_end`
      (`NOW`);
+   - `home_type` when the user asked about one kind of home (`single_family`,
+     `condo`, `townhouse`, `multi_family`, `manufactured`, `land`);
+   - leave `purchase_types` unset for sales. Rentals are left out by default.
+     Set `purchase_types: "rental"` only for a rent report;
    - `limit` up to 100, and page with `offset` when there are more results.
+   - Use the `price_stats` and `note` in the result. The note says how many
+     records were scanned and how many duplicates were removed.
 2. Call `search_active_listings` for the same area and filters, to see the
-   current inventory and the asking prices.
+   current inventory and the asking prices. Use the same `home_type`, and
+   `purchase_types: "buy"` so that rentals do not lower the asking prices.
+3. If a search returns 0 results and includes `feed_coverage`, tell the user
+   which areas the MLS feed covers. Do not invent numbers for the area.
 
 ## 3. Calculate
 

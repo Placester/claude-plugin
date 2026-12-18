@@ -30,6 +30,9 @@ If the user gave arguments with the command, use them: $ARGUMENTS
    - Set `open_house_filter_start` and `open_house_filter_end` (ISO 8601) to
      the tour day or weekend.
    - Set `only_with_images: 1` when the user wants to share the results.
+   - Set `home_type` when the user named a kind of home, such as `condo`.
+   - Each open house has a `local` time in the home's time zone. Use that
+     text in the plan. Do not convert the times again.
 2. If there are few open houses, also call `search_active_listings` with the
    same criteria. Mark those homes as "showing by appointment".
 3. For the best 3 to 6 homes, call `get_listing_details` with the

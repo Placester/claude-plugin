@@ -25,7 +25,10 @@ There are two ways. Ask when the user does not say:
   `blog_id`, `title`, `content` (HTML), an optional `excerpt`, `slug` and
   `categories`. To show images, use `<img>` tags only with public image
   addresses that the user has the right to use, or images from the media
-  library. Placester copies them into the media library.
+  library. Placester copies them into the media library. To pick an image,
+  call `list_media` (the user's photos) or `search_stock_photos` (free stock
+  photos). Both show a photo grid in apps that support cards. Keep the
+  photographer credit that `search_stock_photos` returns.
 - **Placester writes it.** `generate_blog_post` uses one of the account's
   AI actions (AI credits). Tell the user that before you call it, and call it
   only after they agree. Pass `blog_id`, `topic` and optional `length`,

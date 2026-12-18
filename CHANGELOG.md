@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.0 — 2026-12-18
+
+- `market-snapshot`, `listing-presentation` and `open-house-tour` use the new
+  `home_type` filter, and keep rentals out of sale numbers.
+- `market-snapshot` uses `price_stats` and says which areas the MLS feed
+  covers when an area has no results.
+- `open-house-tour` uses the local open house time from the search.
+- `website-refresh` reads one page as short text with `get_site_data`.
+- `blog-post` picks images from the photo grids of `list_media` and
+  `search_stock_photos`.
+
 ## 1.0.0 — 2026-12-17
 
 First release.

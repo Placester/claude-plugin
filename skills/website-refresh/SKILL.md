@@ -16,7 +16,9 @@ If the user gave arguments with the command, use them: $ARGUMENTS
 1. Call `list_sites` and pick the site's `blog_id`. Ask if there is more than
    one site.
 2. Call `get_site_data` for pages, modules and settings, `get_navigation`
-   for the menu, and `get_page_content` for one page's text.
+   for the menu, and `get_site_data` with a `page_id` for one page's text
+   and links. That view is short. Use `view: "full"` only when you need the
+   raw module settings.
 3. If the user wants ideas, suggest 3 to 5 specific changes, such as a
    clearer home page headline, an updated bio, or a new area page.
 
