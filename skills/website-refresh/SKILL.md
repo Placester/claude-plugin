@@ -1,6 +1,6 @@
 ---
 name: website-refresh
-description: Review and update the agent's Placester website - read pages and navigation, plan edits from a plain-language request, apply approved edits to the draft, and publish the draft only after the user reviews it. Use when a real estate agent wants to change their website text, add a page, update their bio, refresh the home page, or publish website changes.
+description: Review and update the agent's classic Placester website, the one edited in Site Edit (not a Mosaic website) - read pages and navigation, plan edits from a plain-language request, apply approved edits to the draft, and publish the draft only after the user reviews it. Use when a real estate agent wants to change their website text, add a page, update their bio, refresh the home page, or publish website changes.
 argument-hint: "[what to change]"
 ---
 
@@ -10,6 +10,11 @@ Change the website safely: plan, approve, write to the draft, review, then
 publish.
 
 ## 1. Read the site
+
+This skill is for a classic Placester website. If the `mosaic_site_status`
+tool is available, call it first. If the account has a Mosaic website, use the
+`mosaic-edit` skill for it. If the account has both kinds, ask which one to
+change and show both addresses.
 
 1. Call `list_sites` and pick the site's `blog_id`. Ask if there is more than
    one site.
@@ -54,8 +59,8 @@ not change yet. Use `get_execution_status` to follow progress.
    nothing is published: review again.
 
 The user can also review and publish in Site Edit in Placester Admin.
-Placester Admin is also where the user creates a new website with AI and
-manages billing.
+Placester Admin is also where the user creates a new classic website with AI
+and manages billing. To build a Mosaic website, use the `mosaic-build` skill.
 
 ## Fair housing
 
