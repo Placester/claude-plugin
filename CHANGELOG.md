@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2 — 2026-12-18
+
+- The plugin icon is the Placester site icon (navy tile, white P), the same
+  one Claude shows for the Placester connector.
+
 ## 1.1.1 — 2026-12-18
 
 - The marketplace entry names Placester, Inc. as the author, with the
