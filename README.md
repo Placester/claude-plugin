@@ -46,13 +46,17 @@ Each skill loads when your request matches it. You can also ask for it by name.
 | `listing-presentation` | Prepares a seller appointment: subject home, comps, competition, description. |
 | `email-campaign` | Drafts listing emails, templates and drip campaigns; sends only on your say-so. |
 | `blog-post` | Writes a blog post as a draft; publishes or schedules only on your say-so. |
-| `website-refresh` | Plans website edits, applies them to the draft, and publishes after review. |
+| `website-refresh` | Plans edits to a classic website, applies them to the draft, and publishes after review. |
+| `mosaic-build` | Builds a new Mosaic website from the agent's real details, up to a preview. |
+| `mosaic-edit` | Edits a Mosaic website draft; publishes, discards or rolls back on your say-so. |
+| `mosaic-launch` | Checks a Mosaic website, takes it live on your say-so, and tests the lead form. |
+| `mosaic-listings` | Adds listing grids and search to a Mosaic website and picks its MLS feeds. |
 | `brokerage-roster` | Manages agents, offices, groups and invitations for a brokerage. |
 
 ## Safety
 
 - Claude asks before it sends email, turns on a drip campaign, publishes a
-  blog post or the website draft, deletes anything, or invites an agent.
+  blog post or the website draft, launches a Mosaic website, deletes anything, or invites an agent.
 - Claude tells you before a step that uses your account's AI credits, such as
   a blog post that Placester writes, or AI-written website edits.
 - Skills that write ad copy follow the Fair Housing Act advertising rule

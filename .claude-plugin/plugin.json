@@ -1,8 +1,8 @@
 {
   "name": "placester",
   "displayName": "Placester",
-  "version": "1.1.10",
-  "description": "Real estate workflows on your Placester account: search MLS listings and open houses, build market snapshots from sold homes, follow up on leads, draft email campaigns and blog posts, refresh your website draft, and manage your brokerage roster.",
+  "version": "1.2.0",
+  "description": "Real estate workflows on your Placester account: search MLS listings and open houses, build market snapshots from sold homes, follow up on leads, draft email campaigns and blog posts, refresh your website draft, build and launch a Mosaic website, and manage your brokerage roster.",
   "author": {
     "name": "Placester, Inc.",
     "email": "support@placester.com",

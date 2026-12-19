@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 — 2026-12-18
+
+- Adds four skills for Mosaic websites, which an agent designs in the chat and
+  Placester hosts: `mosaic-build`, `mosaic-edit`, `mosaic-launch` and
+  `mosaic-listings`.
+- `website-refresh` is for classic Placester websites. It checks for a Mosaic
+  website first.
+
 ## 1.1.10 — 2026-12-18
 
 - The icon is a 512 by 512 PNG at the top of the plugin. The directory
