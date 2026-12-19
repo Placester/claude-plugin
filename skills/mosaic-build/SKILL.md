@@ -63,9 +63,9 @@ Get these right the first time:
   most three short links. It must not wrap to three lines or cover the title.
 - **Site icon.** Add `favicon.svg` and link it from every page.
 - **Listings.** Check the market with `search_active_listings` before you set
-  a city. Ignore results whose ID starts with `DEMOAI`: they are sample homes
-  that a Mosaic site never shows. Set `property-type` on every grid that promises homes. The
-  `mosaic-listings` skill has the details.
+  a city. Results whose ID starts with `DEMOAI` are sample homes, shown only
+  until the account has an approved MLS feed. Set `property-type` on every grid
+  that promises homes. The `mosaic-listings` skill has the details.
 - **Disclosures.** Keep `pl-attribution` visible on every page with listings.
 - **Property page.** It already has an inquiry form. Do not add a second one.
 
