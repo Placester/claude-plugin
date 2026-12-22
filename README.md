@@ -51,12 +51,13 @@ Each skill loads when your request matches it. You can also ask for it by name.
 | `mosaic-edit` | Edits a Mosaic website draft; publishes, discards or rolls back on your say-so. |
 | `mosaic-launch` | Checks a Mosaic website, takes it live on your say-so, and tests the lead form. |
 | `mosaic-listings` | Adds listing grids and search to a Mosaic website and picks its MLS feeds. |
+| `mosaic-domain` | Connects your own domain to a Mosaic website and gives you the DNS records to add. |
 | `brokerage-roster` | Manages agents, offices, groups and invitations for a brokerage. |
 
 ## Safety
 
 - Claude asks before it sends email, turns on a drip campaign, publishes a
-  blog post or the website draft, launches a Mosaic website, deletes anything, or invites an agent.
+  blog post or the website draft, launches a Mosaic website, connects or removes a domain, deletes anything, or invites an agent.
 - Claude tells you before a step that uses your account's AI credits, such as
   a blog post that Placester writes, or AI-written website edits.
 - Skills that write ad copy follow the Fair Housing Act advertising rule

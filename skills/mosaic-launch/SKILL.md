@@ -54,7 +54,7 @@ draft, so check the changed pages again.
 1. Show the `live_url`. The agent can pick a friendlier free address with
    `mosaic_set_site_subdomain`. Confirm the exact name first. This also
    removes a custom domain that is connected. To connect the agent's own
-   domain, use the domain tools and the rules in `mosaic_get_design_guide`.
+   domain, use the `mosaic-domain` skill.
 2. Call `mosaic_get_publication` and `mosaic_get_site_settings` again. If the
    `draft_revision` is not the one you checked, review what changed. Launch
    publishes the draft as it is at that moment.

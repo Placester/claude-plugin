@@ -2,9 +2,9 @@
 
 ## 1.2.0 — 2026-12-22
 
-- Adds four skills for Mosaic websites, which an agent designs in the chat and
-  Placester hosts: `mosaic-build`, `mosaic-edit`, `mosaic-launch` and
-  `mosaic-listings`.
+- Adds five skills for Mosaic websites, which an agent designs in the chat and
+  Placester hosts: `mosaic-build`, `mosaic-edit`, `mosaic-launch`,
+  `mosaic-listings` and `mosaic-domain`.
 - `website-refresh` is for classic Placester websites. It checks for a Mosaic
   website first.
 
