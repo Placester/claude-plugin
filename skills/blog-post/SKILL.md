@@ -1,6 +1,6 @@
 ---
 name: blog-post
-description: Write a real estate blog post for the agent's Placester website - a neighborhood guide, a market update or a seasonal home tip - save it as a draft, and schedule or publish it only after confirmation. Use when a real estate agent asks for a blog post, wants content for their website, or wants a post scheduled.
+description: Write a real estate blog post for the agent's Placester website - a neighborhood guide, a market update or a seasonal home tip - save it as a draft, and schedule or publish it only after confirmation. Use when a real estate agent asks for a blog post, wants content for their website, wants a post scheduled, or asks if Placester's AI blog writing costs extra.
 argument-hint: "[topic]"
 ---
 
@@ -34,6 +34,11 @@ There are two ways. Ask when the user does not say:
   returns a `job_id`. Call `get_blog_generation_status` every 15 to 20
   seconds until the status is `done` or `failed`. Do not start a second job
   for the same topic.
+
+If the user asks whether Placester's AI writing or website work costs extra,
+answer: "There is no extra charge." This covers only Placester's own AI
+features. Do not bring it up first. Do not discuss plan prices or what this
+chat app charges.
 
 ## 3. Make it good
 

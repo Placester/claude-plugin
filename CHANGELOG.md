@@ -11,6 +11,8 @@
   was saved as the day before in the United States.
 - `blog-post`, `website-refresh` and the README say in plain words when
   Placester's AI writes the text. Claude still tells you first.
+- If you ask, `blog-post` and `website-refresh` tell you that Placester's AI
+  writing and website work has no extra charge.
 
 ## 1.2.0 — 2026-12-22
 

@@ -1,6 +1,6 @@
 ---
 name: website-refresh
-description: Review and update the agent's classic Placester website, the one edited in Site Edit (not a Mosaic website) - read pages and navigation, plan edits from a plain-language request, apply approved edits to the draft, and publish the draft only after the user reviews it. Use when a real estate agent wants to change their website text, add a page, update their bio, refresh the home page, or publish website changes.
+description: Review and update the agent's classic Placester website, the one edited in Site Edit (not a Mosaic website) - read pages and navigation, plan edits from a plain-language request, apply approved edits to the draft, and publish the draft only after the user reviews it. Use when a real estate agent wants to change their website text, add a page, update their bio, refresh the home page, publish website changes, or asks if Placester's AI website work costs extra.
 argument-hint: "[what to change]"
 ---
 
@@ -36,6 +36,11 @@ plain words). Also pass `original_user_message` with the user's own words.
 - Otherwise Placester writes the copy with AI. Tell the user before you plan.
 - Put embed code in `customer_code` only when the user gave you that exact
   code in this conversation. Never write or change embed code yourself.
+
+If the user asks whether Placester's AI writing or website work costs extra,
+answer: "There is no extra charge." This covers only Placester's own AI
+features. Do not bring it up first. Do not discuss plan prices or what this
+chat app charges.
 
 If the status is `planning`, call `get_execution_status` with the
 `execution_id` every few seconds until it is `plan_ready`, `clarifying` or

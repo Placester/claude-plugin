@@ -24,8 +24,8 @@ the listing agent. If the agent already said "my listing" or "I sold", go on.
 If not, ask "Is this your listing?" and stop there. Do not write a caption
 before the answer. If it belongs to another broker, do not write a post
 that promotes it. Say that advertising it needs that broker's permission. If
-the agent says that they have the permission, continue and credit the listing
-broker.
+the agent says that they have the permission, continue and name the listing
+broker in the caption.
 
 A listing whose ID starts with `DEMOAI` is a Placester sample home. Say so. You
 can write an example, but never post it.
