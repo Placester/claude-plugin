@@ -2,9 +2,10 @@
 
 Placester is a website, IDX and CRM platform for real estate agents and
 brokerages. This plugin connects Claude to your Placester account and adds
-skills for everyday real estate work: tour planning, market snapshots, lead
-follow-up, listing presentations, email campaigns, blog posts, website
-updates and brokerage roster management.
+skills for everyday real estate work: a morning briefing, tour planning,
+market snapshots, lead follow-up, buyer matching, open house follow-up, social
+posts, listing presentations, email campaigns, blog posts, website updates and
+brokerage roster management.
 
 The plugin has two parts:
 
@@ -40,10 +41,14 @@ Each skill loads when your request matches it. You can also ask for it by name.
 
 | Skill | What it does |
 |---|---|
+| `morning-briefing` | Sums up new leads, tasks, activity and new listings, with what to do first. |
 | `open-house-tour` | Finds open houses and active listings for a buyer and plans a tour. |
 | `market-snapshot` | Summarizes recent sales and inventory in an area, with honest limits. |
 | `follow-up` | Reviews a lead's history and suggests the next step; adds notes and tasks. |
+| `buyer-match` | Compares homes with your buyers' saved searches and drafts a message to each match. |
+| `open-house-follow-up` | Turns a sign-in sheet into CRM leads, notes and tasks on your say-so; drafts thank-you emails. |
 | `listing-presentation` | Prepares a seller appointment: subject home, comps, competition, description. |
+| `social-post` | Writes a caption and picks the photos for your listing; posts only through a social app you connect, on your say-so. |
 | `email-campaign` | Drafts listing emails, templates and drip campaigns; sends only on your say-so. |
 | `blog-post` | Writes a blog post as a draft; publishes or schedules only on your say-so. |
 | `website-refresh` | Plans edits to a classic website, applies them to the draft, and publishes after review. |
@@ -58,6 +63,8 @@ Each skill loads when your request matches it. You can also ask for it by name.
 
 - Claude asks before it sends email, turns on a drip campaign, publishes a
   blog post or the website draft, launches a Mosaic website, connects or removes a domain, deletes anything, or invites an agent.
+- Placester does not post to social media. If you connect a separate social
+  posting app, Claude shows you the final post and asks before it uses that app.
 - Claude tells you before a step that uses your account's AI credits, such as
   a blog post that Placester writes, or AI-written website edits.
 - Skills that write ad copy follow the Fair Housing Act advertising rule

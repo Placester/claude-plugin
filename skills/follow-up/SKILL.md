@@ -51,7 +51,9 @@ Show the exact text first. Write only after the user says yes.
 
 - `create_note` with `contact_id`, a short `subject` and the `note` text.
 - `create_task` with `contact_id`, a `subject`, an optional `due_date`
-  (ISO 8601) and a `task_type` such as call or email.
+  and a `task_type` such as call or email. Give the due date a time and the
+  agent's UTC offset, such as `2026-11-02T09:00:00-05:00`. A date alone is
+  saved as midnight UTC, which is the day before in the United States.
 - `complete_task` when the user says a task is done.
 - `update_saved_search` to change a saved search's filters or alert
   frequency (`none`, `daily` or `weekly`). Show the current and the new

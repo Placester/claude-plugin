@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.0 — Not released
+
+- Adds four skills: `social-post`, `morning-briefing`, `buyer-match` and
+  `open-house-follow-up`.
+- `social-post` writes the caption and picks the listing's own photos. It can
+  post through a separate social posting app if one is connected, and asks
+  first.
+- `follow-up` gives each task a due time in the agent's time zone. A date alone
+  was saved as the day before in the United States.
+
 ## 1.2.0 — 2026-12-22
 
 - Adds five skills for Mosaic websites, which an agent designs in the chat and
