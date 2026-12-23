@@ -9,6 +9,8 @@
   first.
 - `follow-up` gives each task a due time in the agent's time zone. A date alone
   was saved as the day before in the United States.
+- `blog-post`, `website-refresh` and the README say in plain words when
+  Placester's AI writes the text. Claude still tells you first.
 
 ## 1.2.0 — 2026-12-22
 

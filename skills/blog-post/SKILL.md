@@ -27,9 +27,9 @@ There are two ways. Ask when the user does not say:
   call `list_media` (the user's photos) or `search_stock_photos` (free stock
   photos). Both show a photo grid in apps that support cards. Keep the
   photographer credit that `search_stock_photos` returns.
-- **Placester writes it.** `generate_blog_post` uses one of the account's
-  AI actions (AI credits). Tell the user that before you call it, and call it
-  only after they agree. Pass `blog_id`, `topic` and optional `length`,
+- **Placester writes it.** With `generate_blog_post`, Placester's AI writes
+  the whole post. Tell the user that before you call it, and call it only
+  after they agree. Pass `blog_id`, `topic` and optional `length`,
   `tone`, `audience_notes`, `keywords`, `categories` and `image_style`. It
   returns a `job_id`. Call `get_blog_generation_status` every 15 to 20
   seconds until the status is `done` or `failed`. Do not start a second job

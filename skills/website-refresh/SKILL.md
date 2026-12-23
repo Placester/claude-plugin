@@ -32,9 +32,8 @@ plain words). Also pass `original_user_message` with the user's own words.
 
 - If the user supplies finished page text to use exactly, set
   `content_only: true` and put each page in `supplied_pages`, copied without
-  change. This writes no AI text and uses no AI credits.
-- Otherwise Placester writes the copy with AI, which can use the account's AI
-  credits. Tell the user before you plan.
+  change. This writes no AI text.
+- Otherwise Placester writes the copy with AI. Tell the user before you plan.
 - Put embed code in `customer_code` only when the user gave you that exact
   code in this conversation. Never write or change embed code yourself.
 

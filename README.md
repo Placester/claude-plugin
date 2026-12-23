@@ -65,8 +65,8 @@ Each skill loads when your request matches it. You can also ask for it by name.
   blog post or the website draft, launches a Mosaic website, connects or removes a domain, deletes anything, or invites an agent.
 - Placester does not post to social media. If you connect a separate social
   posting app, Claude shows you the final post and asks before it uses that app.
-- Claude tells you before a step that uses your account's AI credits, such as
-  a blog post that Placester writes, or AI-written website edits.
+- Claude tells you before Placester's AI writes for you, such as a whole blog
+  post or website copy.
 - Skills that write ad copy follow the Fair Housing Act advertising rule
   (42 U.S.C. § 3604(c), 24 CFR 100.75). They describe the property, not the
   people.
