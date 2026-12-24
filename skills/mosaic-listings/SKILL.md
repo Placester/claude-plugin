@@ -32,13 +32,19 @@ Do not publish an empty grid.
 ## 2. Build the grid
 
 Call `mosaic_get_design_guide` for the current filters, then edit the draft as
-the `mosaic-edit` skill describes. Example:
+the `mosaic-edit` skill describes. For example, a featured row of homes over
+750,000 dollars in Raleigh is one `pl-listing-grid` tag with these attributes:
 
-```html
-<pl-listing-grid city="Raleigh" state="NC" min-price="750000"
-  property-type="single-family; condo; townhouse" limit="6"
-  paging="none"></pl-listing-grid>
-```
+| Attribute | Value |
+|---|---|
+| `city` | `Raleigh` |
+| `state` | `NC` |
+| `min-price` | `750000` |
+| `property-type` | `single-family; condo; townhouse` |
+| `limit` | `6` |
+| `paging` | `none` |
+
+Write a separate closing tag. Do not self-close the tag.
 
 - **Set `property-type` on every grid that promises homes.** A price limit
   alone also shows land, apartment buildings and commercial listings.

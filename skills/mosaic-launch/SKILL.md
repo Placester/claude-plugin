@@ -58,7 +58,7 @@ draft, so check the changed pages again.
 2. Call `mosaic_get_publication` and `mosaic_get_site_settings` again. If the
    `draft_revision` is not the one you checked, review what changed. Launch
    publishes the draft as it is at that moment.
-3. Ask: "Make your website public now at <live_url>?"
+3. Ask: "Make your website public now?" Show the `live_url` in the question.
 4. Only after a clear yes, call `mosaic_set_site_launch` with
    `launched: true` and the current settings `revision`.
 5. Read the settings again. Say that the site is live only when `launched` is
@@ -80,7 +80,7 @@ Forms in the preview never deliver leads. After launch:
 4. If not, ask what the form said on the screen and which address they used. A
    preview address is the most common cause. Do not say that the form works
    until you find the person. If it still fails on the live address, send the
-   agent to support@placester.com.
+   agent to Placester Support.
 
 Use the `follow-up` skill for real leads after that.
 

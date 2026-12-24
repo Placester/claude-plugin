@@ -1,6 +1,6 @@
 ---
 name: mosaic-domain
-description: Connect an agent's own domain name to their Placester Mosaic website, give them the exact DNS records to add, and follow the status until HTTPS works. Also checks, changes or removes a connected domain. Use when an agent with a Mosaic site says "use my own domain", "connect janesmithhomes.com", "what DNS records do I need?" or "my domain is not working".
+description: Connect an agent's own domain name to their Placester Mosaic website, give them the exact DNS records to add, and follow the status until HTTPS works. Also checks, changes or removes a connected domain. Use when an agent with a Mosaic site says "use my own domain", "connect my domain name", "what DNS records do I need?" or "my domain is not working".
 argument-hint: "[domain name]"
 ---
 
@@ -22,9 +22,9 @@ Connecting a domain does not launch the site. If the site is not launched, use
 
 ## 2. Ask three questions
 
-1. What is the exact address? `www.example.com` and `example.com` are two
-   different addresses, and a Mosaic site connects to one of them. Suggest
-   `www`, because some DNS companies do not support the record that the
+1. What is the exact address? The name with `www` in front and the name
+   without it are two different addresses, and a Mosaic site connects to one
+   of them. Suggest `www`, because some DNS companies do not support the record that the
    address without `www` needs. The agent can forward the other address at
    their DNS company.
 2. Do you own it, and can you sign in to change its DNS?
@@ -41,7 +41,7 @@ you give them. They must not change the nameservers or the MX records.
 2. Repeat the exact address and what will change. Ask for a clear yes.
 3. Call `mosaic_map_site_domain` with the address, the `validation` and the
    `revision`.
-4. Give the agent the records from `domain_status.dns_records` in a table:
+4. Give the agent the `dns_records` from `domain_status` in a table:
    type, name and value. Copy the values exactly. `CNAME_OR_ALIAS` means a
    CNAME for an address such as `www`, and an ALIAS or ANAME for the address
    without `www`.
@@ -50,7 +50,7 @@ For `self-hosted`, the order matters. The current website must first send the
 addresses in `validation_redirects` from `from` to `to`, so that the
 certificate is ready before the switch. Many website builders cannot do this.
 If the agent cannot, stop before the DNS change and send them to
-support@placester.com. Do not tell them to switch DNS early; the address can
+Placester Support. Do not tell them to switch DNS early; the address can
 show a security warning until the certificate is ready.
 
 If the result has no records yet, call `mosaic_refresh_site_domain`.
@@ -66,7 +66,7 @@ again; ask the agent to come back.
 | `state: ready` | The domain works with HTTPS. Ask them to open it. |
 | `dns_status` is not `valid-configuration` | The records are missing, wrong or not visible yet. Compare them one by one. |
 | `certificate_status` is not `issued` | Placester waits for the certificate. Keep the records in place. |
-| `MOSAIC_DOMAIN_IN_USE` | Another site uses this address. If it is the agent's old website, support@placester.com can help to free it. |
+| `MOSAIC_DOMAIN_IN_USE` | Another site uses this address. If it is the agent's old website, Placester Support can help to free it. |
 
 Say that the domain is connected only when `state` is `ready`.
 

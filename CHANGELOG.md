@@ -13,8 +13,12 @@
   Placester's AI writes the text. Claude still tells you first.
 - If you ask, `blog-post` and `website-refresh` tell you that Placester's AI
   writing and website work has no extra charge.
+- The Mosaic skills no longer hold a sample web address, an email address or
+  a code sample. The directory's text check refused 1.2.0 for them.
 
 ## 1.2.0 — 2026-12-22
+
+Not published in the directory. Version 1.3.0 includes these changes.
 
 - Adds five skills for Mosaic websites, which an agent designs in the chat and
   Placester hosts: `mosaic-build`, `mosaic-edit`, `mosaic-launch`,
