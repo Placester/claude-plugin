@@ -65,7 +65,7 @@ Get these right the first time:
 - **Listings.** Check the market with `search_active_listings` before you set
   a city. Results whose ID starts with `DEMOAI` are sample homes, shown only
   until the account has an approved MLS feed. Set `property-type` on every grid
-  that promises homes. The `mosaic-listings` skill has the details.
+  that promises homes. The design guide has the details.
 - **Disclosures.** Keep `pl-attribution` visible on every page with listings.
 - **Property page.** It already has an inquiry form. Do not add a second one.
 

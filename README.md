@@ -55,7 +55,6 @@ Each skill loads when your request matches it. You can also ask for it by name.
 | `mosaic-build` | Builds a new Mosaic website from the agent's real details, up to a preview. |
 | `mosaic-edit` | Edits a Mosaic website draft; publishes, discards or rolls back on your say-so. |
 | `mosaic-launch` | Checks a Mosaic website, takes it live on your say-so, and tests the lead form. |
-| `mosaic-listings` | Adds listing grids and search to a Mosaic website and picks its MLS feeds. |
 | `mosaic-domain` | Connects your own domain to a Mosaic website and gives you the DNS records to add. |
 | `brokerage-roster` | Manages agents, offices, groups and invitations for a brokerage. |
 
