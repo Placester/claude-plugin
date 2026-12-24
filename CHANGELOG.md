@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.0 — Not released
+## 1.3.0 — 2026-12-24
 
 - Adds four skills: `social-post`, `morning-briefing`, `buyer-match` and
   `open-house-follow-up`.
