@@ -1,6 +1,16 @@
 # Changelog
 
+## 1.3.1 — 2026-12-24
+
+- `mosaic-listings` describes a listing grid in plain words. The design guide
+  that Placester returns gives the exact form. The directory's text check
+  refused 1.3.0 for this skill.
+- `mosaic-listings` can show only the agent's own listings, their office's
+  listings or one neighborhood, where the account's MLS feeds allow it.
+
 ## 1.3.0 — 2026-12-24
+
+Not published in the directory. Version 1.3.1 includes these changes.
 
 - Adds four skills: `social-post`, `morning-briefing`, `buyer-match` and
   `open-house-follow-up`.
@@ -18,7 +28,7 @@
 
 ## 1.2.0 — 2026-12-22
 
-Not published in the directory. Version 1.3.0 includes these changes.
+Not published in the directory. Version 1.3.1 includes these changes.
 
 - Adds five skills for Mosaic websites, which an agent designs in the chat and
   Placester hosts: `mosaic-build`, `mosaic-edit`, `mosaic-launch`,

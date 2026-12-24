@@ -31,29 +31,25 @@ Do not publish an empty grid.
 
 ## 2. Build the grid
 
-Call `mosaic_get_design_guide` for the current filters, then edit the draft as
-the `mosaic-edit` skill describes. For example, a featured row of homes over
-750,000 dollars in Raleigh is one `pl-listing-grid` tag with these attributes:
-
-| Attribute | Value |
-|---|---|
-| `city` | `Raleigh` |
-| `state` | `NC` |
-| `min-price` | `750000` |
-| `property-type` | `single-family; condo; townhouse` |
-| `limit` | `6` |
-| `paging` | `none` |
-
-Write a separate closing tag. Do not self-close the tag.
+Call `mosaic_get_design_guide` for the current tags, filters and their exact
+form, then edit the draft as the `mosaic-edit` skill describes. For example, a
+featured row of homes over 750,000 dollars in Raleigh is one `pl-listing-grid`
+with the city Raleigh, the state NC, a minimum price of 750000, the property
+types single-family, condo and townhouse, a limit of 6 and no paging.
 
 - **Set `property-type` on every grid that promises homes.** A price limit
   alone also shows land, apartment buildings and commercial listings.
-- For several towns in one state, separate them with semicolons:
-  `city="Cary; Apex"`. For towns in two states, make one grid for each state.
-- Use `paging="none"` for a featured row and `paging="buttons"` for a results
+- For several towns in one state, put them all in the city filter, separated
+  with semicolons. For towns in two states, make one grid for each state.
+- Turn paging off for a featured row. Use paging with buttons for a results
   page. A grid shows at most 24 listings at a time.
-- On `search.html`, use `from-url` and leave out the city and state, so that
-  visitors can search every area the feeds cover.
+- On the search page, let the grid take its filters from the visitor's search,
+  as the guide shows. Leave out the city and state, so that visitors can
+  search every area the feeds cover.
+- For a grid of only the agent's own listings or their office's listings, or
+  for a neighborhood, call `mosaic_get_search_filters` first. Use the
+  listed-by filter only where `listed_by` says true. Use only the neighborhood
+  names that it returns. Never write an agent or office ID into a page.
 - For one listing, use `pl-listing` with the listing ID and the feed ID. Copy
   both from a real Placester result. If you do not have both, do not guess.
 - The heading must match the filters. Do not write "All homes in Raleigh"
@@ -66,9 +62,9 @@ Say so plainly. Do not build a lookalike:
 
 | Request | Answer |
 |---|---|
-| Only my own or my office's listings | Not available yet. Single listings can be featured by ID. They need a manual change when the home sells. |
+| My own or my office's listings, when `listed_by` says false | Not available for this account now. Single listings can be featured by ID. They need a manual change when the home sells. |
 | Sold or pending homes | Mosaic shows active listings only. The `market-snapshot` skill can give sold numbers in chat. |
-| Neighborhood, school or county grids | Not available as a filter. Offer the city or ZIP codes. |
+| School or county grids | Not available as a filter. Offer the city, the ZIP codes or a neighborhood. |
 
 ## 4. Change the feeds
 
