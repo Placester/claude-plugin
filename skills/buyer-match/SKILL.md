@@ -1,6 +1,6 @@
 ---
 name: buyer-match
-description: Match listings to the people in the agent's CRM - compare new listings, or one home, with the saved searches of all their buyers, then draft a message to each match. Use when a real estate agent asks "who would want this listing?", "do any of my buyers match?", "which buyers should see the new listings?" or "match my buyers to what came on the market". It starts from the whole buyer list. To plan home visits for one buyer, use the open-house-tour skill.
+description: Match listings to the people in the agent's CRM - compare new listings, or one home, with the saved searches of all their buyers, then draft a message to each match. Use when a real estate agent asks "who would want this listing?", "do any of my buyers match?", "which buyers should see the new listings?" or "match my buyers to what came on the market", or wants a digest or a short list of new listings for each client, or for one client by name ("anything new for Maria this week?"). It starts from the whole buyer list. To plan home visits for one buyer, use the open-house-tour skill.
 argument-hint: "[address, or area and period]"
 ---
 
@@ -63,6 +63,25 @@ is not in the listing data, write "not in the listing". Do not count it as met.
 Before you suggest a message, call `list_notes` for each matched buyer. A note
 can say that the person already bought, or asked for no contact. Leave that
 person out and say why.
+
+### If the agent wants a digest for each client
+
+Group the result by buyer, not by home. Give each buyer their own part:
+
+1. the name, and what they asked for in one line;
+2. **New for them:** up to 5 homes that match, newest first: address, price,
+   beds and baths, list date and the reason it fits;
+3. **Close:** up to 2 homes, with the one thing that each one misses;
+4. **Next step** for the agent, such as "send these two" or "call: nothing new
+   in 30 days, ask if the budget changed".
+
+Put buyers with new matches first. Name the buyers with nothing new in one line
+at the end. For more than 10 buyers with matches, show the first 10 and offer
+the rest. If the agent names one client, make the digest for that person only.
+
+A part of the digest is for the agent. If the agent wants to send it, write the
+client's version as in section 4: no notes from the CRM, and no other client's
+name.
 
 ## 4. Draft the messages
 

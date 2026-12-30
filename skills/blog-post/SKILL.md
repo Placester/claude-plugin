@@ -40,7 +40,37 @@ answer: "There is no extra charge." This covers only Placester's own AI
 features. Do not bring it up first. Do not discuss plan prices or what this
 chat app charges.
 
-## 3. Make it good
+**Categories.** Use the `categories` that the user names, or suggest one or two.
+A name that does not exist yet is created, so ask which names the blog already
+uses, and copy the spelling. This connector cannot set tags. If the user asks for
+tags, say so. Do not put them in the text, and do not save them as categories
+unless the user agrees.
+
+## 3. Research a neighborhood or town article
+
+Do this before you write about a place.
+
+1. Agree on the exact place, and what the article is for.
+2. Find the facts. Use web search if this assistant has it. If it does not, ask
+   the user for the facts, and use only those. Prefer the town, the county, the
+   parks department, the transit agency and the places' own websites. Useful
+   facts: parks and trails, main streets and shops by name, train and bus lines,
+   yearly events, landmarks, and how and when the area was built.
+3. Check that each place is still open and that each date is for this year. Use a
+   fact only if you found it in a source. If two sources disagree, leave it out.
+4. For homes and prices, use the `market-snapshot` skill, not a website.
+5. Ask the user for one or two things only a local agent knows, such as a
+   favorite walk. This makes the article theirs. Do not invent it.
+6. Write it in your own words. Show the user the draft with a list of the facts
+   and their sources, so that they can check them. If they asked you to save it
+   first, save it as a draft, and then give them the same list. Say also what you
+   changed from their request, such as an opening time that does not fit. Link a
+   source in the post only when it helps the reader.
+
+Leave out school scores, crime figures and population make-up, even if a source
+has them. You can name the school district and say where to look up its reports.
+
+## 4. Make it good
 
 - Use real local facts. For a market update, use the `market-snapshot`
   skill for the numbers. For listings, use `search_active_listings`.
@@ -48,7 +78,7 @@ chat app charges.
   action, such as contacting the agent.
 - Do not invent statistics, school ratings, crime figures or quotes.
 
-## 4. Publish or schedule
+## 5. Publish or schedule
 
 `publish_blog_post` makes the post public. Call it only after the user says
 to publish or gives a time:

@@ -1,6 +1,6 @@
 ---
 name: open-house-tour
-description: Plan a buyer's open house tour or showing day from the agent's MLS feed. Use when a real estate agent asks which open houses to visit this weekend, wants a tour plan for a buyer, asks for homes that match a buyer's criteria, or wants listing cards to share with a client.
+description: Find homes for one buyer and plan their open house tour or showing day from the agent's MLS feed. Use when a real estate agent asks which open houses to visit this weekend, wants a tour plan for a buyer, says "find homes for my buyer" with beds, a price or an area, or wants listing cards to share with a client.
 argument-hint: "[area] [budget] [beds] [day]"
 ---
 

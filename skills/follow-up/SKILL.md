@@ -1,6 +1,6 @@
 ---
 name: follow-up
-description: Follow up on a lead or contact in the Placester CRM - find the person, read their notes, tasks, saved searches and website activity, then suggest the next step, draft a message, and add a note or task. Use when a real estate agent asks who to follow up with, asks about a lead by name, wants a summary of a contact, or wants to log a call.
+description: Follow up on a lead or contact in the Placester CRM - find the person, read their notes, tasks, saved searches and website activity, then suggest the next step, draft a message, and add a note or task. Use when a real estate agent asks who to follow up with, asks about a lead by name, wants a summary of a contact, is about to call someone and wants a quick brief, or wants to log a call.
 argument-hint: "[person name, email or phone]"
 ---
 
@@ -41,6 +41,22 @@ Give a short brief:
 - what they look at: areas, price range and saved properties;
 - one recommended next step, with a reason.
 
+**Before a call.** If the agent is about to call or meet the person, give a
+shorter brief that they can read in 20 seconds, and nothing else:
+
+1. **Who:** name, buyer or seller, and how they came to the agent.
+2. **Last time:** the date and what was said or promised.
+3. **Since then:** the one or two most useful things they did, with dates.
+4. **Open:** a late or open task about them.
+5. **Ask:** two questions that move things forward, from what is missing in
+   their record.
+6. **Phone:** the number to call.
+
+If there is no earlier contact, say "First call". Do not fill a line that has no
+data. Do not tell the agent to say "I saw you looked at this home": it can feel
+like watching. Suggest a question in its place, such as "Which areas are you
+looking at now?". After the call, offer to save a note and the next task.
+
 When their activity shows clear interest, you can call
 `search_active_listings` with matching criteria and `available_only: 1`, and
 suggest 2 or 3 homes to send. A home under contract is not a good suggestion.
@@ -53,7 +69,7 @@ Show the exact text first. Write only after the user says yes.
 - `create_task` with `contact_id`, a `subject`, an optional `due_date`
   and a `task_type` such as call or email. Give the due date a time and the
   agent's UTC offset, such as `2026-11-02T09:00:00-05:00`. A date alone is
-  saved as midnight UTC, which is the day before in the United States.
+  saved as 9:00 AM in the account's time zone.
 - `complete_task` when the user says a task is done.
 - `update_saved_search` to change a saved search's filters or alert
   frequency (`none`, `daily` or `weekly`). Show the current and the new

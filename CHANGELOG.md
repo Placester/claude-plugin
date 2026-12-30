@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.4.0 — not released yet
+
+- Adds six skills: `buyer-decision-brief`, `town-compare`, `seller-update`,
+  `property-flyer`, `client-questions` and `contact-import`.
+- `market-snapshot` makes a monthly report. It compares the month with the one
+  before and with a year earlier, and saves it as a draft blog post.
+- `buyer-match` can make a digest of new homes for each client.
+- `open-house-tour` starts more reliably when an agent asks to find homes for one
+  buyer.
+- `blog-post` researches a town or neighborhood before it writes, and names its
+  sources. It explains how categories work, and says that it cannot set tags.
+- `follow-up` gives a short brief before a call.
+- `open-house-follow-up` finds a visitor by the last four digits of the phone
+  number. The CRM keeps a number as it was typed, so a search for the whole
+  number missed people who were already there.
+- `follow-up` and `open-house-follow-up` say what a task with a date and no time
+  does now: it is due at 9:00 AM in the account's time zone.
+
 ## 1.3.2 — 2026-12-24
 
 - Leaves out the `mosaic-listings` skill for now. `mosaic-edit` covers listing

@@ -1,7 +1,7 @@
 ---
 name: market-snapshot
-description: Build a market snapshot from recent sold homes and active listings in the agent's MLS feed - median and average sale price, price per square foot, price range, and current inventory. Use when a real estate agent asks how the market is doing in an area, asks for comps or sold prices, or wants numbers for a newsletter, a blog post or a client conversation.
-argument-hint: "[city or ZIP] [property type] [last N days]"
+description: Build a market snapshot of one area from recent sold homes and active listings in the agent's MLS feed - median and average sale price, price per square foot, price range, and current inventory - or a monthly market report that compares the month with the one before and saves it as a draft blog post. Use when a real estate agent asks how the market is doing in an area, asks for comps or sold prices, wants numbers for a newsletter or a client conversation, or says "do my monthly market update". To compare two or more areas with each other, use town-compare.
+argument-hint: "[city or ZIP] [property type] [last N days or month]"
 ---
 
 # Market snapshot
@@ -16,7 +16,7 @@ Confirm these values. Use sensible defaults and say what you used:
 
 - area: a city, ZIP code or county;
 - property type: default to residential;
-- the period: default to the last 90 days;
+- the period: default to the last 90 days. For a monthly report, use section 5;
 - optional filters: bedrooms, price band or square feet.
 
 ## 2. Get the data
@@ -67,6 +67,52 @@ comes from fewer than 5 records, and say why.
 
 Do not predict prices. Do not describe an area as "up and coming",
 "declining" or similar. Report the numbers.
+
+## 5. The monthly report
+
+Use this when the user asks for a monthly update or report, or asks how a month
+compares with the one before.
+
+**Periods.** Use the last full calendar month, unless the user names another.
+Compare it with the month before, and with the same month one year earlier,
+because sales change with the season. Run `search_sold_listings` one time for
+each period with the same place, `home_type` and filters, and change only
+`close_date_start` and `close_date_end`. Give the first and the last day as
+dates, such as `2026-11-01` and `2026-11-30`.
+
+**What to compare.** The number of sales, the median sale price and the median
+price per square foot, each with the change as a number and a percentage.
+
+- If a period has fewer than 5 sales, do not give its median or a percentage.
+  Offer a longer period, such as three months against the three months before, or
+  a larger area. Use the same one for all periods.
+- If a period has 5 to 15 sales, give the change, and say that a few sales can
+  cause it.
+- Some sales of the last few weeks can reach the MLS late. If the month ended
+  less than two weeks ago, say that its count can still go up.
+- The connector shows only the homes for sale today, not the number a month ago.
+  Give today's number with its date. Compare it with last month only if the user
+  gives you last month's report.
+- If a year ago has no sales in the feed, leave that comparison out and say so.
+
+Say what changed, not why. Do not write "a buyer's market", "prices are falling"
+or a forecast from one month of sales.
+
+**Save it as a draft post.** Write the report for clients: a title with the area
+and the month, the main facts, the table, a short explanation in plain words, the
+line "Based on sales in the MLS feed, as of [date]", and one call to action.
+Leave out the addresses of single sales, because some MLSs limit what an agent
+can publish about them. Show the post. Then:
+
+1. Call `list_sites` for the `blog_id`. If there is more than one site, ask.
+2. Call `create_blog_post` with `title`, `content` (HTML), an `excerpt` and the
+   `categories` the user wants, such as "Market updates". If the user already
+   asked for a saved draft, save it. If not, ask first.
+3. Say that it is an unpublished draft. To publish or schedule it, use the
+   `blog-post` skill, which asks first.
+
+Numbers from listings whose ID starts with `DEMOAI` come from Placester sample
+homes. Say so, and put "Sample data" in the title of the post.
 
 ## Fair housing
 

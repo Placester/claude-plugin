@@ -23,7 +23,9 @@ have the right facts. If the home is not found, use only what the agent says.
 ## 2. Check who is already in the CRM
 
 For each visitor, call `search_people` with the email in `query`. If there is
-no email or no match, search the phone, and then the full name.
+no email or no match, search the last four digits of the phone and compare all
+the digits, and then search the full name. The CRM keeps a phone number as it was
+typed, so a search for the whole number can miss it.
 
 - **Found by email or phone:** use that person. Do not make a new one.
 - **Same name only:** show both and ask if it is the same person.
@@ -60,7 +62,7 @@ For each visitor, in this order:
 3. `create_task` with the `contact_id`, a `subject`, a `due_date` and a
    `task_type`, such as call or email. Give the due date a time and the agent's
    UTC offset, such as `2026-11-02T09:00:00-05:00`. A date alone is saved as
-   midnight UTC, which is the day before in the United States.
+   9:00 AM in the account's time zone.
 
 If a call fails, go on with the next visitor. At the end, report the real
 result: how many people are new, how many notes and tasks are saved, and each
