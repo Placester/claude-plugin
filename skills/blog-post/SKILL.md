@@ -51,11 +51,13 @@ unless the user agrees.
 Do this before you write about a place.
 
 1. Agree on the exact place, and what the article is for.
-2. Find the facts. Use web search if this assistant has it. If it does not, ask
-   the user for the facts, and use only those. Prefer the town, the county, the
-   parks department, the transit agency and the places' own websites. Useful
-   facts: parks and trails, main streets and shops by name, train and bus lines,
-   yearly events, landmarks, and how and when the area was built.
+2. Find the facts. Call `get_area_facts` for the town or ZIP code. If you name a
+   place from its `local_places`, put the text of `attribution_to_show` at the end
+   of the post. For the rest, use web search if this assistant has it. If it does
+   not, ask the user for the facts, and use only those. Prefer the town, the
+   county, the parks department, the transit agency and the places' own websites.
+   Useful facts: parks and trails, main streets and shops by name, train and bus
+   lines, yearly events, landmarks, and how and when the area was built.
 3. Check that each place is still open and that each date is for this year. Use a
    fact only if you found it in a source. If two sources disagree, leave it out.
 4. For homes and prices, use the `market-snapshot` skill, not a website.

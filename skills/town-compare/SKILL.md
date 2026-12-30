@@ -54,9 +54,12 @@ sample homes. Say that the numbers are only an example.
 
 ## 3. Get the local facts
 
-Only if the agent wants more than prices, or asked for local places. Use web
-search if this assistant has it. If it does not, ask the agent for the facts, or
-leave this part out and say so.
+Only if the agent wants more than prices, or asked for local places. Call
+`get_area_facts` one time for each area. It gives parks, shops, food, transit and
+public schools with their sources. A list can be incomplete, so do not count the
+places to compare two areas. For the rest, such as tax rates and travel times, use
+web search if this assistant has it. If it does not, ask the agent, or leave that
+part out and say so.
 
 Good facts, the same ones for each area:
 

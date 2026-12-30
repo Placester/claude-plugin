@@ -2,8 +2,15 @@
 
 ## 1.4.0 — not released yet
 
-- Adds six skills: `buyer-decision-brief`, `town-compare`, `seller-update`,
-  `property-flyer`, `client-questions` and `contact-import`.
+- Adds ten skills: `buyer-decision-brief`, `town-compare`, `seller-update`,
+  `property-flyer`, `client-questions`, `contact-import`, `listing-watch`,
+  `search-visibility`, `community-page` and `property-page`. The last four need
+  the connector tools for listing alerts, search text, area facts and listing
+  pages.
+- `website-refresh` and the new website skills check a slow publish and never
+  publish again while it is in progress.
+- `town-compare` and `blog-post` get facts about a place from Placester, with
+  the source.
 - `market-snapshot` makes a monthly report. It compares the month with the one
   before and with a year earlier, and saves it as a draft blog post.
 - `buyer-match` can make a digest of new homes for each client.

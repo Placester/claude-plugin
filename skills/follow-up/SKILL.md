@@ -73,9 +73,8 @@ Show the exact text first. Write only after the user says yes.
 - `complete_task` when the user says a task is done.
 - `update_saved_search` to change a saved search's filters or alert
   frequency (`none`, `daily` or `weekly`). Show the current and the new
-  values first. `filters` replaces the whole filter list. This connector
-  cannot create a new saved search; the agent can create one in Placester
-  Admin.
+  values first. `filters` replaces the whole filter list. To set up
+  a new search with email alerts, use the `listing-watch` skill.
 - `update_person` to change a status or contact field. Show the change
   first.
 

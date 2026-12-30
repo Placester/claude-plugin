@@ -97,8 +97,8 @@ The agent can copy the text.
 After the agent sends a message, offer to save a note with `create_note`. Show
 the note first.
 
-This connector cannot create a saved search. The agent can create one in
-Placester Admin.
+To email a buyer new homes every day or every week, use the `listing-watch`
+skill.
 
 ## Fair housing
 

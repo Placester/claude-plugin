@@ -1,6 +1,6 @@
 ---
 name: website-refresh
-description: Review and update the agent's classic Placester website, the one edited in Site Edit (not a Mosaic website) - read pages and navigation, plan edits from a plain-language request, apply approved edits to the draft, and publish the draft only after the user reviews it. Use when a real estate agent wants to change their website text, add a page, update their bio, refresh the home page, publish website changes, or asks if Placester's AI website work costs extra.
+description: Review and update the agent's classic Placester website, the one edited in Site Edit (not a Mosaic website) - read pages and navigation, plan edits from a plain-language request, apply approved edits to the draft, show what is waiting in the draft, and publish it only after the user reviews it. Use when a real estate agent wants to change their website text, add a page such as "my services", update their bio or refresh the home page, asks to publish their website changes or if those changes are live, or asks if Placester's AI website work costs extra.
 argument-hint: "[what to change]"
 ---
 
@@ -61,6 +61,20 @@ not change yet. Use `get_execution_status` to follow progress.
 3. Only after a clear yes, call `publish_site_draft` with `blog_id` and the
    `draft_version` from step 1. If the draft changed since the review,
    nothing is published: review again.
+4. Read `publish_state` in the answer:
+   - **`published`:** the changes are live. Give the `live_url`. If
+     `still_pending` is more than 0, say that some changes are not live yet.
+   - **`in_progress`:** a large website can need a few minutes. This is not an
+     error. Say that it is still publishing. Wait about a minute, call
+     `get_draft_status`, and read the `state` in `last_publish`. Never call
+     `publish_site_draft` again while it is in progress. If you cannot wait,
+     tell the agent to ask you again in a few minutes.
+   - **An error, no answer, or `failed`:** some changes can be live already. Call
+     `get_draft_status` first. If `last_publish` is in progress, wait. If it
+     failed, tell the agent why, show what is still pending, and ask before you
+     publish again.
+
+   Say that a change is live only when the state is `published`.
 
 The user can also review and publish in Site Edit in Placester Admin.
 Placester Admin is also where the user creates a new classic website with AI
