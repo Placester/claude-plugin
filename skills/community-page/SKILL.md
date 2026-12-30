@@ -57,11 +57,27 @@ Use simple HTML: headings, short paragraphs and lists. About 300 to 600 words:
 If you name a place from `local_places`, put the text of `attribution_to_show` in
 small letters as the last line of the page. It is a condition of the map data.
 
-Do not put prices or numbers of sales in the text. They get old, and MLS rules can
+Do not put prices or numbers of homes in the text. They get old, and MLS rules can
 limit how they are shown.
 
-Show the page with a list of the facts and their sources. Ask the agent to approve
-it, and stop.
+**Live sections.** Look at the inputs of `create_edit_plan` first. If a page in
+`supplied_pages` has no `live_area` input, the page has text only. Then do not offer
+or promise live market numbers, a map or a list of homes. If the agent asks for
+them, say that you cannot add them from this chat.
+
+If the input is there, the website can add market numbers above your text, and a
+map and the homes for sale below it. They come from the agent's MLS and stay up to
+date. Offer them only if both of these are true:
+
+- The website has an approved MLS connection.
+- `search_active_listings` finds homes with the exact place name that you plan to
+  use. The MLS can use another name for the place. With no match, the page shows
+  an empty map and no homes.
+
+If one of them is not true, make the page with text only and say why.
+
+Show the page with a list of the facts and their sources, and say which live
+sections it gets. Ask the agent to approve it, and stop.
 
 ## 4. Put it in the website draft
 
@@ -72,14 +88,20 @@ Call `create_edit_plan` with:
 - `supplied_pages` with one page: `page_type` as `area`, the `title`, the approved
   text in `body` without any change, and a `summary` of one sentence if the agent
   approved it. Set `add_to_navigation` to true only if the agent wants it in the
-  menu.
+  menu;
+- `live_area` in that page, only if the tool has that input and the agent approved
+  the live sections. It has a `place_type` (`city`, `county`, `zip_code` or
+  `neighborhood`), one `place` without its state, and the two-letter `state`. A
+  ZIP code needs no state. Send `sections` only if the agent does not want all
+  three: `market`, `map` and `listings`.
 
 This uses the approved text as it is. Placester's AI writes nothing. Always keep
 `content_only` as true, also when you try again. Do not use a backslash in the
 title, the text or the summary.
 
-The page has text only. Do not promise a live map, a list of homes or market
-numbers on it.
+If the answer has `live_area_note`, the page gets text only. Tell the agent, and ask
+if they still want it, before you call `execute_edit_plan`. Do not say that the page
+shows live homes.
 
 If the status is `planning`, call `get_execution_status` with the `execution_id`
 every few seconds until it is `plan_ready` or `failed`. Do not send the plan
