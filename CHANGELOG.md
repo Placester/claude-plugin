@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.4.0 — not released yet
+## 1.4.0 — 2026-12-31
 
 - Adds ten skills: `buyer-decision-brief`, `town-compare`, `seller-update`,
   `property-flyer`, `client-questions`, `contact-import`, `listing-watch`,
